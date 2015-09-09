@@ -3,8 +3,7 @@
 - 原文 <https://github.com/objc-zen/objc-zen-book>
 - Gitbook 链接(包含 PDF, mobi, epub 格式): <http://yourtion.gitbooks.io/objc-zen-book-cn/> (感谢 [yourtion](https://github.com/yourtion) 整理 )
 
-
-![](./images/zen-logo-thumb.png)
+![](https://github.com/jeremiahyan/objc-zen-book-cn/blob/master/images/zen-logo-thumb.png)
 
 
 * [前言](#前言)
@@ -203,7 +202,7 @@ fail:
 
 不要使用尤达表达式。尤达表达式是指，拿一个常量去和变量比较而不是拿变量去和常量比较。它就像是在表达 “蓝色是不是天空的颜色” 或者 “高个是不是这个男人的属性” 而不是  “天空是不是蓝的” 或者 “这个男人是不是高个子的” 
 
-![Yoda](./images/yoda.png)
+![Yoda](https://github.com/jeremiahyan/objc-zen-book-cn/blob/master/images/yoda.png)
 
 （译者注：名字起源于星球大战中尤达大师的讲话方式，总是用倒装的语序）
 
@@ -1821,7 +1820,7 @@ Block 是 Objective-C 版本的 lambda 或者 closure（闭包）。
 
 用 LLDB 来展示 block 是这样子的：
 
-![](./images/blocks_debugger.png)
+![](https://github.com/jeremiahyan/objc-zen-book-cn/blob/master/images/blocks_debugger.png)
 
 
 最重要的事情是 `__block` 声明的变量和指针在 block 里面是作为显示操作真实值/对象的结构来对待的。
