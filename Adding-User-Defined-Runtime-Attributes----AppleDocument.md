@@ -10,7 +10,7 @@ Add initialization of custom runtime attributes to objects that do not have a co
 3. Choose View > Utilities > Show Identity Inspector.  
   The Identity inspector appears in the utility area. As shown below, the user defined runtime attributes editor is one of the items in the inspector.
 
-![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_pane_2x.png)
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_pane_2x.png)   
 4. Click the Add button (+) in the lower left of the user defined runtime attributes editor.
 
 A new runtime attribute appears in the editor as shown below.
@@ -70,9 +70,10 @@ Use user defined runtime attributes to set an initial value for objects that do 
 ../Art/IB_H_user_rt_attribs_eg.shot/Resources/shot_2x.png
 The custom view will get this message when the nib is loaded:
 
-[customView setValue:[NSNumber numberWithBoolean:NO] forKeyPath:@"isDataLoaded"];
-[customView setValue:@"Hatha" forKeyPath:@"excersize.yoga"];
-[customView setValue:nil forKeyPath:@"myData"];
+    [customView setValue:[NSNumber numberWithBoolean:NO] forKeyPath:@"isDataLoaded"];
+    [customView setValue:@"Hatha" forKeyPath:@"excersize.yoga"];
+    [customView setValue:nil forKeyPath:@"myData"];  
+
 Important: The property or key path for the user defined runtime attribute must exist in the object otherwise an exception will occur.
 Related Articles
 Definitive Discussion
