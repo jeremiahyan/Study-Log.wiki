@@ -48,9 +48,11 @@ Use user defined runtime attributes to set an initial value for objects that do 
 ../Art/IB_H_user_rt_attribs_eg.shot/Resources/shot_2x.png
 The custom view will get this message when the nib is loaded:
 
-    [customView setValue:[NSNumber numberWithBoolean:NO] forKeyPath:@"isDataLoaded"];
-    [customView setValue:@"Hatha" forKeyPath:@"excersize.yoga"];
-    [customView setValue:nil forKeyPath:@"myData"];  
+```objective-c
+[customView setValue:[NSNumber numberWithBoolean:NO] forKeyPath:@"isDataLoaded"];
+[customView setValue:@"Hatha" forKeyPath:@"excersize.yoga"];
+[customView setValue:nil forKeyPath:@"myData"];  
+```
 
 Important: The property or key path for the user defined runtime attribute must exist in the object otherwise an exception will occur.
 Related Articles
