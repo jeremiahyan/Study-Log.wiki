@@ -29,42 +29,22 @@ Set the initial value for the new custom attribute in the Value field.
 
 The editor for the value depends on the Type set in step 6.
 
-Value Type
-Object Types
-Editor
-Boolean
-NSNumber
-A checkbox. Checked is true, unchecked is false.
-Number
-NSNumber
-A text editor that accepts a valid numerical value. Entering an invalid numerical value results in Xcode presenting an error dialog.
-String
-NSString
+**Value Type** | **Object Types** | **Editor**  
+---------- | ---------- | ----------  
+Boolean | `NSNumber` | A checkbox. Checked is true, unchecked is false.  
+Number | `NSNumber` | A text editor that accepts a valid numerical value. Entering an invalid numerical value results in Xcode presenting an error dialog.  
+String | `NSString
 A text editor that accepts any valid string.
-Localized String
-NSLocalizedString
+Localized String | `NSLocalizedString
 A text editor that accepts any valid string. Adds an entry to strings files for the localized string.
-Point
-CGPoint
-A text editor that accepts a pair of numbers in the form {x, y} where x and y are both valid CGFloat values.
-Size
-CGSize
-A text editor that accepts a pair of numbers in the form {width, height} where width and height are valid CGFloat values.
-Rect
-CGRect
-A text editor that accepts two pairs of numbers in the form {{x, y}, {width, height}} where all entries are valid CGFloat values.
-Range
-NSRange
-A text editor that accepts a pair of numbers in the form {location, range} where location and range are valid NSUInteger values.
-Color
-CGColor
-A color editor.
-Image
-UIImage on iOS or NSImage on OS X.
-The name of an image in an Asset Catalog or of a resource file containing an image.
-Nil
-Nil
-No editor.
+Point | `CGPoint` | A text editor that accepts a pair of numbers in the form {x, y} where x and y are both valid CGFloat values.  
+Size | `CGSize` | A text editor that accepts a pair of numbers in the form {width, height} where width and height are valid CGFloat values.  
+Rect | `CGRect` | A text editor that accepts two pairs of numbers in the form {{x, y}, {width, height}} where all entries are valid CGFloat values.  
+Range | `NSRange` | A text editor that accepts a pair of numbers in the form {location, range} where location and range are valid NSUInteger values.  
+Color | `CGColor` | A color editor.  
+Image | `UIImage` on iOS or `NSImage` on OS X. | The name of an image in an Asset Catalog or of a resource file containing an image.  
+Nil | `Nil` | No editor.  
+
 Use user defined runtime attributes to set an initial value for objects that do not have an interface builder inspector. For example, if you add the following entries in the identity inspector for a custom view:
 
 ../Art/IB_H_user_rt_attribs_eg.shot/Resources/shot_2x.png
