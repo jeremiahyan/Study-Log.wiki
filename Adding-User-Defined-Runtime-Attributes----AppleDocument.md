@@ -33,10 +33,8 @@ The editor for the value depends on the Type set in step 6.
 ---------- | ---------- | ----------  
 Boolean | `NSNumber` | A checkbox. Checked is true, unchecked is false.  
 Number | `NSNumber` | A text editor that accepts a valid numerical value. Entering an invalid numerical value results in Xcode presenting an error dialog.  
-String | `NSString
-A text editor that accepts any valid string.
-Localized String | `NSLocalizedString
-A text editor that accepts any valid string. Adds an entry to strings files for the localized string.
+String | `NSString` | A text editor that accepts any valid string.  
+Localized String | `NSLocalizedString` | A text editor that accepts any valid string. Adds an entry to strings files for the localized string.  
 Point | `CGPoint` | A text editor that accepts a pair of numbers in the form {x, y} where x and y are both valid CGFloat values.  
 Size | `CGSize` | A text editor that accepts a pair of numbers in the form {width, height} where width and height are valid CGFloat values.  
 Rect | `CGRect` | A text editor that accepts two pairs of numbers in the form {{x, y}, {width, height}} where all entries are valid CGFloat values.  
