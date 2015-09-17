@@ -1,7 +1,7 @@
 #iOS  
 ## UI  
 ###   Storyboard   
-* [[Adding User Defined Runtime Attributes -- AppleDocument]]
+* [[Adding User Defined Runtime Attributes \-\- AppleDocument]]
 
 #Books  
-* [[禅与Objective C编程艺术]]  
+* [[禅与Objective\-C编程艺术]]  
