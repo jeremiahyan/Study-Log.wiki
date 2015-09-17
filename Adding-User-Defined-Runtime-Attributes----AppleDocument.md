@@ -21,7 +21,7 @@ Add initialization of custom runtime attributes to objects that do not have a co
 
 6. Click on the Type attribute for the item and choose a type from pop-up menu that appears.
 
-![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_types_2x.png)
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_types_2x.png)  
 7. Set the initial value for the new custom attribute in the Value field.
   The editor for the value depends on the Type set in step 6.
 
@@ -41,7 +41,7 @@ Nil | `Nil` | No editor.
 
 Use user defined runtime attributes to set an initial value for objects that do not have an interface builder inspector. For example, if you add the following entries in the identity inspector for a custom view:
 
-![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_eg_2x.png)
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_eg_2x.png)  
 The custom view will get this message when the nib is loaded:
 
 ```objective-c
