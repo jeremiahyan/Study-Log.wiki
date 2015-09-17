@@ -12,22 +12,18 @@ Add initialization of custom runtime attributes to objects that do not have a co
 
 ![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_pane_2x.png)   
 4. Click the Add button (+) in the lower left of the user defined runtime attributes editor.
+  A new runtime attribute appears in the editor as shown below.
 
-A new runtime attribute appears in the editor as shown below.
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_types_2x.png)  
+5. Double-click on the Key Path field of the new attribute to edit the key path for the attribute.  
+  For example, to initialize a runtime property called `isDataLoaded`, replace "keyPath" with "isDataLoaded". Similarly, to initialize the `yoga` key in the `exercise` dictionary, enter "excersize.yoga".  
+  Press Return to accept the value.
 
-../Art/IB_H_user_rt_attribs_new.shot/Resources/shot_2x.png
-Double-click on the Key Path field of the new attribute to edit the key path for the attribute.
+6. Click on the Type attribute for the item and choose a type from pop-up menu that appears.
 
-For example, to initialize a runtime property called isDataLoaded, replace "keyPath" with "isDataLoaded". Similarly, to initialize the yoga key in the exercise dictionary, enter "excersize.yoga".
-
-Press Return to accept the value.
-
-Click on the Type attribute for the item and choose a type from pop-up menu that appears.
-
-../Art/IB_H_user_rt_attribs_types.shot/Resources/shot_2x.png
-Set the initial value for the new custom attribute in the Value field.
-
-The editor for the value depends on the Type set in step 6.
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_types_2x.png)
+7. Set the initial value for the new custom attribute in the Value field.
+  The editor for the value depends on the Type set in step 6.
 
 **Value Type** | **Object Types** | **Editor**  
 ---------- | ---------- | ----------  
@@ -45,7 +41,7 @@ Nil | `Nil` | No editor.
 
 Use user defined runtime attributes to set an initial value for objects that do not have an interface builder inspector. For example, if you add the following entries in the identity inspector for a custom view:
 
-../Art/IB_H_user_rt_attribs_eg.shot/Resources/shot_2x.png
+![](https://developer.apple.com/library/mac/recipes/xcode_help-interface_builder/Art/IB_H_user_rt_attribs_eg_2x.png)
 The custom view will get this message when the nib is loaded:
 
 ```objective-c
@@ -54,7 +50,8 @@ The custom view will get this message when the nib is loaded:
 [customView setValue:nil forKeyPath:@"myData"];  
 ```
 
-Important: The property or key path for the user defined runtime attribute must exist in the object otherwise an exception will occur.
-Related Articles
-Definitive Discussion
+> **Important:** The property or key path for the user defined runtime attribute must exist in the object otherwise an exception will occur.  
+
+### Related Articles  
+### Definitive Discussion  
 (None)
