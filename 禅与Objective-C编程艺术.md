@@ -2,6 +2,7 @@
 
 - 原文 <https://github.com/objc-zen/objc-zen-book>
 - Gitbook 链接(包含 PDF, mobi, epub 格式): <http://yourtion.gitbooks.io/objc-zen-book-cn/> (感谢 [yourtion](https://github.com/yourtion) 整理 )
+- forked from [oa414](https://github.com/oa414/objc-zen-book-cn)
 
 ![](https://github.com/jeremiahyan/objc-zen-book-cn/blob/master/images/zen-logo-thumb.png)
 
