@@ -1,4 +1,6 @@
 #iOS  
+## Runtime  
+* [[Self & Super]]
 ## Variables
 ###   @property
 ## UI  
